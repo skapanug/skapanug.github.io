@@ -1,0 +1,55 @@
+
+
+.portfolio{
+    display: grid;
+    grid-template-columns: 12rem minmax(0, 1fr);
+    margin: 0;
+    font: 1rem/1.5 system-ui, sans-serif;
+    color: #20312d;
+}
+
+nav, main{
+    padding: 1.25rem;
+    overflow-wrap: anywhere;
+}
+
+nav{
+    background: #e4f1ec;
+
+}
+
+nav ul{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav a{
+    display: block;
+    padding: 0.65rem 0;
+    color: #155869;
+}
+
+/* Responsive design */
+
+/* For Tablets */
+@media (max-width: 894rem){
+    /* new css styles for tablets */
+    .portfolio{
+        grid-template-columns: minmax(0, 1fr);
+    }
+    nav ul{
+        display: flex;
+        flex-wrap: wrap;
+        gap:0 1rem;
+
+    }
+}
+/* For Mobile */
+@media (max-width: 36rem){
+    /* new css styles for mobile */
+    nav, main{
+        padding: 0.75rem;
+    }
+}
+
