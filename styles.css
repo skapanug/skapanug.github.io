@@ -33,7 +33,7 @@ nav a{
 /* Responsive design */
 
 /* For Tablets */
-@media (max-width: 894rem){
+@media (max-width: 56rem){
     /* new css styles for tablets */
     .portfolio{
         grid-template-columns: minmax(0, 1fr);
@@ -53,3 +53,39 @@ nav a{
     }
 }
 
+
+.project-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 1rem;
+}
+
+.project-card{
+    width: 20rem;
+    border: 2px solid #1c5418;
+    border-radius: 0.75rem;
+    padding: 1rem;
+    background: #fff;
+}
+
+
+.project-card img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.project-card h2{
+    text-align: center;
+}
+
+
+#certifications a{
+    display: block;
+    margin-bottom: 1rem;
+}
+
+#certifications img{
+    width: 12rem;
+    height: auto;
+}
